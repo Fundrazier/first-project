@@ -1,0 +1,35 @@
+/* external styling */
+
+body{
+     background-color: rgba(33, 25, 103, 0.854);
+    color: darkgrey; 
+}
+/* internal styling */
+
+h1{
+    color: fuchsia;
+}
+h2{
+    color: red;
+}
+strong{
+    color: lavenderblush;
+}
+i{
+    color: lawngreen;
+}
+p{
+    color: indigo;
+}
+p{
+    color: navy;
+}
+ul{
+    color: darkred;
+}
+li{
+    color: greenyellow;
+}
+ol{
+color: lightgreen;
+}
